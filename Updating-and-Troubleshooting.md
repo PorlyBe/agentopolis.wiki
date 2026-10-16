@@ -61,7 +61,7 @@ Agentopolis is probably already running, maybe started by `start.sh` in the back
   machine.
 - **Quiet sessions drop off.** A running session with no activity for longer than the window (30 minutes by default)
   loses its floor until it does something again. Raise it under **⚙ Settings → Advanced** or with `--window-min`.
-- **Seeing made-up sessions instead of yours?** If the header's chips read "PAYMENTS API", "MOBILE APP" and friends, you started it with
+- **Seeing made-up sessions instead of yours?** If the header's chips read "RECIPE BOX", "PIXEL QUEST" and friends, you started it with
   `--demo` (or `npm run demo`). Use `npm start`.
 - A brand-new session gets its floor within a couple of seconds of writing its first transcript line.
 

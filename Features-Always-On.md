@@ -98,7 +98,7 @@ from the server's snapshot. The read state of your mail is kept in this browser.
 **What you see.** Per-session items on each floor:
 - The floor's **plaque** carries a hairline **context gauge** along its lower edge (subagents get a thin strip under
   their screen), the open **PR's number** in green enamel, and **medals** as brass studs at its right end.
-- A **stack mascot** on the desk for the main language or stack being edited (for example a crab for Rust), with a
+- A **stack mascot** on the desk for the main language or stack being edited (for example a snake for Python), with a
   second one when another stack has a fair share of the work.
 - A **coin jar** left of the chair fills with today's estimated spend (on a log scale, full at $300) with a coin drop
   and a clink as it rises.
@@ -299,7 +299,7 @@ sessions and agents), a CI corner, the weather and more. It opens from the newsp
 your desk, or the [blimp](Features-Outside#-blimp). **Esc** closes it.
 
 **Data.** The server writes it from what it already gathered (sessions, the GitHub street, trophies, the weather) and
-keeps the day's ledger in the temp folder, so a restart keeps the morning's news.
+keeps the day's record in the temp folder, so a restart keeps the morning's news.
 
 **Demo.** `?demo=gazette` opens it, with an invented paper if none is printed.
 

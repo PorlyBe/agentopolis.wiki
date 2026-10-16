@@ -194,7 +194,7 @@ These are not negotiable, because people run this against their own work:
   your PR description, and a switch to turn it off. GitHub goes through `gh` without a shell, and only with read
   commands.
 - **`--demo` invents everything.** Demo data never comes from the machine. Invent repo names (`acme/skyline`), logins
-  (`alice-dev`, `bob-codes`) and titles. No real names, companies, repos, ticket ids or home paths in code, demos, docs
+  (`alice-dev`, `bob-builds`) and titles. No real names, companies, repos, ticket ids or home paths in code, demos, docs
   or screenshots.
 - **The user's name comes from `--name`** (`snap.owner`, `api.owner`). Don't hard-code one.
 - **Escape** anything from a transcript or GitHub before it goes into HTML (`api.esc`).

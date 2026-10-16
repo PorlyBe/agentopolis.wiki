@@ -3,7 +3,7 @@
 These ten features bring the GitHub side of your work into the tower: your open pull requests, the whole team's PR
 queue, Actions runs, deploys on the default branch, releases, reviews of your PRs and the shape of the repo's
 branches. They all read the same repo: the GitHub repo (the `origin` remote) that most of your live Claude Code
-sessions sit in, for example `acme/payments-api`. Everything is read-only. Nothing here posts, comments or changes
+sessions sit in, for example `acme/skyline`. Everything is read-only. Nothing here posts, comments or changes
 anything on GitHub. Each one can be switched off under ⚙ Settings → Features → GitHub (see [Settings](Settings)),
 and each has a `?demo=` that plays it with made-up data (see [Demos](Demos)).
 

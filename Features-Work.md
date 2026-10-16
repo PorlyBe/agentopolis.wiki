@@ -233,9 +233,9 @@ Only fresh skill loads (under 2 minutes old) get the walk to the shelf; older on
 Each keeps its last result until the next run. A change of state flashes.
 
 **What triggers it.** `Bash` calls that run a suite:
-- `cargo test`, `nextest`, `clippy` or `mutants`;
 - `pnpm test`, `vitest`, `lint` or `typecheck`;
-- `npx vitest` or `pnpm exec vitest`.
+- `npx vitest` or `pnpm exec vitest`;
+- `cargo test`, `nextest`, `clippy` or `mutants`.
 
 This includes runs inside a `-C` or `--filter`, and runs by the session's subagents. The service is the top-level folder of the repo (or the worktree's folder). A call with no result yet is running. A background run stays running until its task notification lands, and then the tail of its output file is read for the verdict. A run older than 40 minutes stops counting as running.
 
@@ -362,9 +362,9 @@ Quoted strings and heredoc bodies are ignored. A call you rejected is dropped. O
 
 ![A window cleaner gondola in front of a floor](images/window-cleaner.png)
 
-**What you see.** A gondola on ropes, hung from a trolley davit on the roof railing, comes down in front of a floor's glass. Two cleaners squeegee it from left to right, labelled with the command ("cargo fmt"), and the panes they leave sparkle for 45 s. There is one gondola, so floors queue for it.
+**What you see.** A gondola on ropes, hung from a trolley davit on the roof railing, comes down in front of a floor's glass. Two cleaners squeegee it from left to right, labelled with the command (for example "npx prettier --write ."), and the panes they leave sparkle for 45 s. There is one gondola, so floors queue for it.
 
-**What triggers it.** A `Bash` run of a formatter or auto-fix by the session or a subagent: `cargo fmt`, `prettier`, `pnpm format`, `eslint --fix`, `biome format`, `cargo clippy --fix` or `ruff format`. Runs under 2 minutes old get a visit.
+**What triggers it.** A `Bash` run of a formatter or auto-fix by the session or a subagent: `prettier`, `pnpm format`, `eslint --fix`, `biome format`, `ruff format`, `cargo fmt` or `cargo clippy --fix`. Runs under 2 minutes old get a visit.
 
 **Interact.** Hover the gondola for the floor, the command and how many floors are waiting ("parked" when idle).
 

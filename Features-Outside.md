@@ -16,11 +16,11 @@ Agentopolis that calls a non-GitHub service on its own behalf; switching it off 
 
 ## 🏙 Skyline towers
 
-![Skyline towers: distant towers with repo signs behind the street](images/skyline-towers.png)
+![Skyline towers: distant towers with repo signs on their roofs, behind the street](images/skyline-towers.png)
 
 **What you see.** Behind the street, between the street buildings and the far skyline, up to **six** dim towers stand
 in for the *other* git repos your live sessions are working in (the repo the street belongs to is left out). Each has a
-rooftop sign with the repo's name, for example `rocket-docs` or `pixel-kit`, and **one lit window per session** working
+rooftop sign with the repo's name, for example `recipe-box` or `trail-map`, and **one lit window per session** working
 there. A window blinks while its session is busy (running a tool, thinking, delegating or building) and stays steadily
 lit otherwise. The towers move with a little parallax as you pan, and at night their lit windows shine through the
 dark, unless something nearer stands in front.
@@ -38,8 +38,8 @@ server groups live sessions by repo and keeps the six with the most sessions.
   the pointer is shown in bold.
 - **Click** to open that session in its terminal, or the first session in the tower if you didn't click a window.
 
-**Demo.** `?demo=skylinetowers` invents six repos (`acme/rocket-docs`, `globex/data-lake`, `initech/pixel-kit`,
-`acme/edge-proxy`, `umbrella/notebooks`, `acme/infra-live`) and spreads the sessions over them. It doesn't move the
+**Demo.** `?demo=skylinetowers` invents six repos (`acme/recipe-box`, `acme/pixel-quest`, `acme/garden-planner`,
+`acme/photo-gallery`, `acme/trail-map`, `acme/blog`) and spreads the sessions over them. It doesn't move the
 camera; zoom out or pan left to see them.
 
 **Network and commands.** No network calls and no GitHub calls. For each live session's working directory the server

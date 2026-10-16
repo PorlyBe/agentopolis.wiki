@@ -17,11 +17,11 @@ your daily streak. They live under ⚙ Settings → Features → **Fun** (see [S
 
 ## 🎬 Director mode
 
-![Director mode on the wide shot, with its lower-third caption](images/director-mode.png)
+![Director mode on the CEO office shot, with its lower-third caption](images/director-mode.png)
 
 **What you see.** The camera flies itself. It picks a shot from what is going on, glides there slowly, holds and drifts
 a little (a slow pan and a breath of zoom), then picks the next. A small lower-third caption bottom-left names each
-shot, for example `Floor 3 · PAYMENTS API — 2 agents at work` or `Roof · deploy launching — …`.
+shot, for example `Floor 3 · RECIPE BOX — 2 agents at work` or `Roof · deploy launching — …`.
 
 Shots it looks for, roughly from hottest to calmest:
 
